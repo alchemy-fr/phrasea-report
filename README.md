@@ -31,6 +31,8 @@ queued events before exiting.
 
 ## Configuration
 
+Works with PostgreSQL 18, with its default SCRAM-SHA-256 password authentication.
+
 | Env var | Description |
 |---|---|
 | `APP_ENV` | Only logged at startup (`prod` or dev mode) |
